@@ -192,6 +192,6 @@ const PROMPT_PARAMS: Record<SummarizationConfigID, PromptParams> = {
 const SummarizationConfigMap = Object.fromEntries(
   Object.entries(PROMPT_PARAMS).map(([id, params]) => [
     id,
-    { prompt: buildPrompt(params), modelId: MODEL.CLAUDE_HAIKU_5_5.id },
+    { prompt: buildPrompt(params), modelId: MODEL.GPT_6_LUNA.id },
   ])
 ) as Record<SummarizationConfigID, SummarizationConfig>;
