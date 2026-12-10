@@ -1,6 +1,6 @@
 export const MODEL = {
   GPT_6_LUNA: {
-    id: "us.openai.gpt-6-luna",
+    id: "us.anthropic.claude-haiku-4-5-20251001-v1:0",
   },
 } as const;
 
